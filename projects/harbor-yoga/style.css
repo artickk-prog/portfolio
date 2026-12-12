@@ -1,0 +1,45 @@
+:root{--bg:#f1f5fb;--ink:#24304a;--muted:#56627a;--sky:#d5e3f5;--lilac:#e4dcf3;--sage:#d6e9df;--sand:#f3e6d4;--accent:#3c5a99;--line:#d3dcec;--font:ui-rounded,"SF Pro Rounded","Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 var(--font)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5.8vw,3.6rem);font-weight:750;letter-spacing:-.03em}
+h2{font-size:clamp(1.35rem,3vw,1.8rem);font-weight:700}h3{font-size:1.15rem}
+p{margin:0 0 1em;max-width:60ch}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+img{max-width:100%;height:auto;display:block}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:.5rem 1rem;z-index:10}.skip:focus{left:0}
+.wrap{width:min(100% - 2.5rem,62rem);margin-inline:auto}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1.5rem;padding-block:1.25rem}
+.brand{font-weight:800;font-size:1.3rem;color:var(--accent);text-decoration:none;letter-spacing:-.02em}
+nav{display:flex;flex-wrap:wrap;gap:.25rem}
+nav a{color:var(--ink);text-decoration:none;padding:.4rem .85rem;border-radius:999px}
+nav a:hover,nav a[aria-current="page"]{background:var(--sky)}nav a[aria-current="page"]{font-weight:700}
+.hero{display:grid;gap:2rem;align-items:center;padding-block:clamp(1.5rem,5vw,3.5rem)}
+.hero-img{width:100%;max-width:28rem;border-radius:24px;justify-self:center}
+.lead{font-size:1.2rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:.75rem 1.5rem;border-radius:999px}
+.btn:hover{background:#2e4679}
+.btn.ghost{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}.btn.ghost:hover{background:var(--sky)}
+.section{padding-block:clamp(1.25rem,4vw,2.25rem)}.intro{padding-top:clamp(1.5rem,5vw,3rem)}
+.band{background:var(--lilac);border-radius:20px;padding:clamp(1.5rem,4vw,2.5rem);margin-block:1rem}
+.trio,.list2,.gal{display:grid;gap:1.25rem}.pad,.list2{padding-block:.5rem 1.5rem}
+.panel{border-radius:16px;padding:1.5rem}.panel p:last-child{margin-bottom:0}
+.sky{background:var(--sky)}.lilac{background:var(--lilac)}.sage{background:var(--sage)}.sand{background:var(--sand)}
+.av{width:3.2rem;height:3.2rem;border-radius:50%;background:#fff;color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:1.3rem;margin-bottom:1rem}
+.price{font-size:2.2rem;font-weight:800;letter-spacing:-.02em;margin-bottom:.3em}
+.scroll{overflow-x:auto;border-radius:14px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:34rem}
+th,td{text-align:left;padding:.8rem 1rem;border-bottom:1px solid var(--line)}
+thead th{background:var(--sky)}tbody th{font-weight:700}
+details{background:#fff;border-radius:12px;padding:.9rem 1.2rem;margin-bottom:.7rem;max-width:44rem}
+summary{cursor:pointer;font-weight:700}details p{margin:.7rem 0 0}
+.plain,.hours{list-style:none;padding:0;margin:0}
+.plain li{padding:.7rem 0;border-bottom:1px solid var(--line)}
+.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px solid rgba(36,48,74,.14)}
+.two{display:grid;gap:2rem}
+figure{margin:0}figure img{border-radius:16px;width:100%}figcaption{font-weight:700;padding-top:.6rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;padding-block:2.5rem;margin-top:2rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}.foot p{margin:0}
+@media (min-width:48em){.hero{grid-template-columns:1.1fr .9fr}.trio,.gal{grid-template-columns:repeat(3,1fr)}.list2{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
